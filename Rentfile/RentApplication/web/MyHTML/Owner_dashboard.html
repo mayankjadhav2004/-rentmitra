@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Owner Dashboard</title>
+  <style>
+    /* ====== Base Styles ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: url("/RentApplication/MyImages/PropertyManagement_anyaberkut-81d439d832e745229cad8de3835a5869.jpg") 
+                  no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      color: #fff;
+    }
+
+    /* ====== Overlay for Better Readability ====== */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: 0;
+    }
+
+    /* ====== Header Section ====== */
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3em;
+      font-weight: 700;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    /* ====== Navigation Section ====== */
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 40px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      background: rgba(33, 150, 243, 0.85);
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-weight: 500;
+      font-size: 1.1em;
+      width: 230px;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    nav a:hover {
+      background-color: rgba(21, 101, 192, 0.95);
+      transform: translateY(-4px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+    }
+
+    /* ====== Footer Section ====== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      font-size: 0.9em;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      nav a {
+        width: 180px;
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏠 Owner Dashboard</h1>
+    <p>Manage Your Properties, Tenants & Payments Seamlessly</p>
+  </header>
+
+  <nav>
+    <a href="/RentApplication/MyHTML/add_Property.html">➕ Add Property</a>
+    <a href="/RentApplication/MyHTML/view_properties.html">🏘️ View My Properties</a>
+    <a href="/RentApplication/MyHTML/rent_payment.html">💰 Rent Payment</a>
+    <a href="/RentApplication/MyHTML/ImageUploadProperty.html">📸 Upload Property Image</a>
+    <a href="/RentApplication/OwnerNotificationTAble">🔔 Notifications</a>
+    <a href="/RentApplication/MyHTML/GetOwnerID.html">🆔 Get Owner ID</a>
+    <a href="/RentApplication/MyHTML/GenerateAggrement.html">📄 Generate Agreement</a>
+  </nav>
+
+  
+</body>
+</html>

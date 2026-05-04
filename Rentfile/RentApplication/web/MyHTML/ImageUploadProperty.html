@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Property Image</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #74ABE2, #5563DE);
+      background-size: cover;
+      color: #333;
+    }
+
+    .upload-container {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px 50px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 400px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #fff;
+      font-size: 24px;
+      margin-bottom: 25px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    label {
+      display: block;
+      color: #fff;
+      font-weight: 600;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+
+    input[type="number"],
+    input[type="file"] {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      background: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+    }
+
+    button {
+      background: linear-gradient(135deg, #5A67D8, #805AD5);
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      padding: 12px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #667EEA, #764BA2);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    ::file-selector-button {
+      background: #5A67D8;
+      border: none;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    ::file-selector-button:hover {
+      background: #764BA2;
+    }
+  </style>
+</head>
+<body>
+  <div class="upload-container">
+    <h2>Upload Image for Property</h2>
+    <form action="/RentApplication/UploadPropertyPhotoServlet" method="post" enctype="multipart/form-data">
+      <label>Property ID:</label>
+      <input type="number" name="property_id" placeholder="Enter Property ID" required>
+
+      <label>Select Image:</label>
+      <input type="file" name="image" accept="image/*" required>
+
+      <button type="submit">Upload Image</button>
+    </form>
+  </div>
+</body>
+</html>

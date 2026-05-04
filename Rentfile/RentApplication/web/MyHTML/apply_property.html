@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Property</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #74ABE2, #5563DE, #A66DE9);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .form-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 50px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 420px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin: 12px 0 6px;
+            color: #444;
+            font-weight: 500;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 15px;
+            transition: 0.3s;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:focus,
+        textarea:focus {
+            border-color: #6c63ff;
+            box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            background: linear-gradient(90deg, #6c63ff, #8b5cf6);
+            color: white;
+            border: none;
+            padding: 12px 40px;
+            margin-top: 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(108, 99, 255, 0.4);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            background: linear-gradient(90deg, #8b5cf6, #6c63ff);
+            box-shadow: 0 6px 18px rgba(108, 99, 255, 0.6);
+        }
+
+        @media (max-width: 480px) {
+            .form-container {
+                width: 90%;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Apply for Property</h2>
+        <form action="/RentApplication/ApplyPropertyServlet" method="post">
+            <label>Tenant Code:</label>
+            <input type="text" name="tenant_code" placeholder="Enter your tenant code" required>
+
+            <label>Property ID:</label>
+            <input type="text" name="property_id" placeholder="Enter property ID" required>
+
+            <label>Message to Owner:</label>
+            <textarea name="message" rows="4" placeholder="Write a message to the owner"></textarea>
+
+            <button type="submit">Apply</button>
+        </form>
+    </div>
+</body>
+</html>

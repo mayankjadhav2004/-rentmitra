@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Broker Portal</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: flex-start;   /* content on left */
+      align-items: flex-end;         /* content near bottom */
+      background: url("/RentApplication/MyImages/Real-Estate-Property-Management-Software-A-Comprehensive-Building-Guide.jpg")
+                  no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* overlay for clarity */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top right, rgba(0,0,0,0.65) 30%, rgba(0,0,0,0.15) 80%);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 50px 70px;
+      width: 30%;
+      min-width: 350px;
+      text-align: left;
+      margin: 50px 0 80px 80px; /* left + bottom spacing */
+      border-left: 5px solid #00bcd4;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #ffffff;
+      font-weight: 700;
+      text-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    h2 {
+      font-size: 1.05em;
+      font-weight: 400;
+      color: #e0e0e0;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .button-container {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    a {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.05em;
+      padding: 14px 22px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #007bff, #00bcd4);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 188, 212, 0.5);
+      text-align: center;
+      width: 250px;
+    }
+
+    a:hover {
+      transform: translateX(10px);
+      background: linear-gradient(90deg, #00bcd4, #007bff);
+      box-shadow: 0 8px 25px rgba(0, 188, 212, 0.7);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      left: 40px;
+      color: #ccc;
+      font-size: 0.9em;
+      z-index: 1;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        width: 85%;
+        margin: 20px auto 40px auto;
+        text-align: center;
+        border-left: none;
+        border-top: 5px solid #00bcd4;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Broker Portal</h1>
+    <h2>List, manage, and promote your properties seamlessly with our smart management tools.</h2>
+
+    <div class="button-container">
+      <a href="/RentApplication/BrokerDetailsServlet">🏠 View All Properties</a>
+      <a href="/RentApplication/MyHTML/add_Property.html">➕ Add New Property</a>
+      <a href="/RentApplication/MyHTML/ImageUploadProperty.html">🖼️ Add Property Image</a>
+    </div>
+  </div>
+
+  <footer>© 2025 RentMitra Major Project</footer>
+</body>
+</html>

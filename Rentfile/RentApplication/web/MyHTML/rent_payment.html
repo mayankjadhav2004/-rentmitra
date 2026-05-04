@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Record Rent Payment</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Arial; background: #f7f8fa; color: #333; margin: 40px; }
+    form { background: white; padding: 20px; border-radius: 10px; width: 400px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin: auto; }
+    input, select { width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 5px; }
+    button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Record Rent Payment</h2>
+  <form action="/RentApplication/RentPaymentServlet" method="post">
+    <input type="hidden" name="tenant_id" value="2">
+
+    <label>Property ID</label>
+    <input type="number" name="property_id" required>
+
+    <label>Owner ID</label>
+    <input type="number" name="owner_id" required>
+
+    <label>Amount</label>
+    <input type="number" name="amount" step="0.01" required>
+
+    <label>Payment Method</label>
+    <select name="method" required>
+      <option value="">Select Method</option>
+      <option>Cash</option>
+      <option>Online</option>
+      <option>Bank Transfer</option>
+    </select>
+
+    <label>Payment Date</label>
+    <input type="date" name="payment_date" required>
+
+    <button type="submit">Record Payment & View Receipt</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Approve Application | RentApplication</title>
+  <style>
+    /* Reset and Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #74ABE2, #5563DE);
+      background-size: cover;
+      color: #fff;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      padding: 40px 50px;
+      width: 420px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 25px;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-weight: 600;
+      margin: 10px 0 6px 5px;
+      color: #f9f9f9;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #333;
+      margin-bottom: 10px;
+      transition: 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      background: #fff;
+      box-shadow: 0 0 5px #5563DE;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(135deg, #5A67D8, #805AD5);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 0;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #667EEA, #764BA2);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 480px) {
+      .form-container {
+        width: 90%;
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Reject Tenant Application</h2>
+    <form action="/RentApplication/SendOwnerDetailServlet" method="post">
+      <label>App. ID (From the Link Above)</label>
+      <input type="text" name="app_id" placeholder="Enter Application ID" required>
+
+      <label>Name:</label>
+      <input type="text" name="owner_name" placeholder="Enter Owner Name" required>
+
+      <label>Address:</label>
+      <input type="text" name="address" placeholder="Enter Address" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="Enter Email" required>
+
+      <label>Phone:</label>
+      <input type="text" name="phone" placeholder="Enter Phone Number" required>
+
+      <label>Message:</label>
+      <textarea name="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send & Reject</button>
+    </form>
+  </div>
+</body>
+</html>

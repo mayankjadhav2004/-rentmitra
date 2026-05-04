@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate Rental Agreement</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f9f9f9; padding: 20px; }
+        h2 { color: #333; }
+        form { background-color: #fff; padding: 20px; border-radius: 10px; max-width: 500px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.2); }
+        select, input[type="text"], button { width: 100%; padding: 10px; margin-top: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { background-color: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <h2>Generate Rental Agreement</h2>
+    <form action="/RentApplication/rentalAggrementServlet" method="get">
+        <label for="property_id">Property ID:</label>
+        <input type="text" name="property_id" id="property_id" required placeholder="Enter Property ID">
+
+        <label for="tenant_code">Tenant Code:</label>
+        <input type="text" name="tenant_code" id="tenant_code" required placeholder="Enter Tenant Code">
+
+        <button type="submit">Generate Agreement</button>
+    </form>
+</body>
+</html>

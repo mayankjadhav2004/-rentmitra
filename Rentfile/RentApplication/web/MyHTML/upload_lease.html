@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Lease Agreement</title>
+  <style>
+    body { font-family: Arial; background: #f8f9fa; text-align:center; }
+    form { background:white; display:inline-block; padding:20px 40px; margin-top:50px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1); }
+    input, button { margin:10px; padding:10px; width:250px; border-radius:5px; border:1px solid #ccc; }
+    button { background:#007bff; color:white; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <h2>Upload Lease Agreement</h2>
+  <form action="/RentApplication/LeaseServlet" method="post" enctype="multipart/form-data">
+    <label>Property ID:</label><br>
+    <input type="number" name="property_id" required><br>
+    <label>Owner ID:</label><br>
+    <input type="number" name="owner_id" required><br>
+    <label>Tenant ID:</label><br>
+    <input type="number" name="tenant_id" required><br>
+    <label>Lease Start Date:</label><br>
+    <input type="date" name="start_date" required><br>
+    <label>Lease End Date:</label><br>
+    <input type="date" name="end_date" required><br>
+    <label>Upload Lease File:</label><br>
+    <input type="file" name="lease_file" accept=".pdf,.jpg,.png" required><br>
+    <button type="submit">Upload Lease</button>
+  </form>
+</body>
+</html>

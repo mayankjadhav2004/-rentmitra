@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>View Properties</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align:center; background-color:#f0f2f5; }
+    form { background:white; padding:20px; border-radius:10px; display:inline-block; margin-top:80px; box-shadow:0 0 10px rgba(0,0,0,0.1); }
+    input, button { padding:10px; margin:10px; width:200px; border-radius:5px; border:1px solid #ccc; }
+    button { background:#007bff; color:white; border:none; cursor:pointer; }
+    button:hover { background:#0056b3; }
+  </style>
+</head>
+<body>
+  <h2>View Your Properties</h2>
+  <form action="/RentApplication/ViewPropertyServlet" method="get">
+    <label for="owner_id">Enter Owner ID:</label><br>
+    <input type="number" id="owner_id" name="owner_id" required><br>
+    <button type="submit">Show Properties</button>
+  </form>
+</body>
+</html>

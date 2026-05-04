@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maintenance Request</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Maintenance Request</h2>
+  <form action="/RentApplication/MaintainanceServlets" method="post" enctype="multipart/form-data">
+    <label>Property ID:</label><input name="property_id" required><br>
+    <label>Tenant ID:</label><input name="tenant_id" required><br>
+    <label>Type:</label><input name="request_type" required><br>
+    <label>Description:</label><textarea name="description"></textarea><br>
+    <label>Photo:</label><input type="file" name="photo"><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

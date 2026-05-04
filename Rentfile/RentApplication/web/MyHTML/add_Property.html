@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Property | RentApplication</title>
+  <style>
+    /* Base styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #3a7bd5, #3a6073);
+      color: #fff;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px 50px;
+      width: 450px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      font-size: 26px;
+      font-weight: 600;
+      margin-bottom: 25px;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #333;
+      transition: 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      background: #fff;
+      box-shadow: 0 0 6px #3a7bd5;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      background: linear-gradient(135deg, #5A67D8, #805AD5);
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      padding: 12px;
+      margin-top: 10px;
+      transition: all 0.3s ease;
+      letter-spacing: 0.5px;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #667EEA, #764BA2);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    ::placeholder {
+      color: #666;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 480px) {
+      .form-container {
+        width: 90%;
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add Property</h2>
+
+    <form action="/RentApplication/AddPropertyServlet" method="post">
+      <input type="text" name="title" placeholder="Property Title" required>
+      <input type="text" name="location" placeholder="Location" required>
+      <input type="text" name="city" placeholder="City" required>
+      <input type="text" name="property_type" placeholder="Property Type">
+      <input type="number" name="rent" placeholder="Monthly Rent">
+      <input type="number" name="price_to_sell" placeholder="Price to Sell">
+      <div style="display:flex; gap:10px;">
+        <input type="date" name="available_from" required style="flex:1;">
+        <input type="date" name="available_to" required style="flex:1;">
+      </div>
+      <textarea name="description" placeholder="Description"></textarea>
+      <button type="submit">Save Property</button>
+    </form>
+  </div>
+</body>
+</html>
